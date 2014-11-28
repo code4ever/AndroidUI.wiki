@@ -27,3 +27,6 @@ git add -p
 6. 合并提交
 git rebase -i HEAD~2
 
+7. pull&push
+git pull origin 
+git push origin HEAD:branch
